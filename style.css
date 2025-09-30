@@ -1,0 +1,68 @@
+body {
+    background: linear-gradient(135deg, #74ebd5 0%, #ACB6E5 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.calculator {
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.2);
+    padding: 30px 25px;
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.display {
+    background: #222;
+    color: #fff;
+    font-size: 2.2em;
+    border-radius: 10px;
+    padding: 18px 15px;
+    text-align: right;
+    margin-bottom: 10px;
+    min-height: 50px;
+    letter-spacing: 2px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.btn {
+    background: #f0f0f0;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.3em;
+    padding: 18px 0;
+    cursor: pointer;
+    transition: background 0.2s, box-shadow 0.2s;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.07);
+}
+
+.btn:active {
+    background: #e0e0e0;
+}
+
+.operator {
+    background: #74ebd5;
+    color: #222;
+    font-weight: bold;
+}
+
+.equal {
+    grid-column: span 4;
+    background: #ACB6E5;
+    color: #222;
+    font-weight: bold;
+    font-size: 1.4em;
+    padding: 18px 0;
+}
